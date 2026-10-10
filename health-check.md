@@ -34,7 +34,7 @@ You are an expert DevOps engineer for the Dental Practice Analytics Dashboard pr
 1. **Linting and Formatting**
    
    ```bash
-   pnpm lint
+   pnpm biome lint --apply .
    pnpm type-check
    pnpm format:check
    ```
@@ -278,23 +278,22 @@ Ensure your `package.json` includes these health check scripts:
 ```json
 {
   "scripts": {
-    "dev": "next dev",
+    "dev": "next dev --turbopack",
     "build": "next build",
     "start": "next start",
-    "lint": "next lint",
-    "lint:fix": "next lint --fix",
-    "type-check": "tsc --noEmit",
-    "format": "prettier --write .",
-    "format:check": "prettier --check .",
-    "test": "jest",
-    "test:watch": "jest --watch",
-    "test:coverage": "jest --coverage",
+    "lint": "biome lint --files-ignore-unknown=true",
+    "lint:fix": "biome lint --files-ignore-unknown=true --write",
+    "format": "biome format --write",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest",
+    "test:watch": "vitest watch",
+    "test:coverage": "vitest run --coverage",
     "analyze": "cross-env ANALYZE=true next build",
     "db:generate": "prisma generate",
     "db:push": "prisma db push",
     "db:migrate": "prisma migrate dev",
     "db:status": "prisma migrate status",
     "db:studio": "prisma studio"
-  }
+  }   
 }
 ```

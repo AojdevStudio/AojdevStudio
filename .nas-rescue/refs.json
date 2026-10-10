@@ -1,0 +1,25 @@
+{
+  "source": "/volume1/projects/dev-utils/AojdevStudio",
+  "original_head": "588991e581c8204cefc7fc358515e9798d16967c",
+  "original_refs": [
+    [
+      "refs/heads/main",
+      "588991e581c8204cefc7fc358515e9798d16967c",
+      "commit"
+    ],
+    [
+      "refs/remotes/origin/HEAD",
+      "588991e581c8204cefc7fc358515e9798d16967c",
+      "commit"
+    ],
+    [
+      "refs/remotes/origin/main",
+      "588991e581c8204cefc7fc358515e9798d16967c",
+      "commit"
+    ]
+  ],
+  "stashes": [],
+  "excluded_new_files": [
+    ".DS_Store"
+  ]
+}

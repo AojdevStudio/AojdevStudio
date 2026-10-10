@@ -250,11 +250,11 @@ Ensure your `package.json` includes these quality scripts:
 {
   "scripts": {
     "lint": "biome lint .",
-    "lint:fix": "biome lint --apply .",
+    "lint:fix": "biome lint --write .",
     "format": "biome format --write .",
     "format:check": "biome format .",
     "check": "biome check .",
-    "check:fix": "biome check --apply .",
+    "check:fix": "biome check --write .",
     "type-check": "tsc --noEmit",
     "quality:check": "pnpm type-check && pnpm check",
     "quality:fix": "pnpm check:fix && pnpm type-check"
