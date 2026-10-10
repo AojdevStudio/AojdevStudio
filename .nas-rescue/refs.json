@@ -1,0 +1,25 @@
+{
+  "source": "/volume1/projects/github/AojdevStudio",
+  "original_head": "4ac6de7a1ab11483a1899205c08d50b49a4390e0",
+  "original_refs": [
+    [
+      "refs/heads/main",
+      "4ac6de7a1ab11483a1899205c08d50b49a4390e0",
+      "commit"
+    ],
+    [
+      "refs/remotes/origin/HEAD",
+      "4ac6de7a1ab11483a1899205c08d50b49a4390e0",
+      "commit"
+    ],
+    [
+      "refs/remotes/origin/main",
+      "4ac6de7a1ab11483a1899205c08d50b49a4390e0",
+      "commit"
+    ]
+  ],
+  "stashes": [],
+  "excluded_new_files": [
+    ".DS_Store"
+  ]
+}
